@@ -1,0 +1,78 @@
+* {
+    margin: 0px; padding: 10px;
+    box-sizing: content-box;
+}
+
+body {
+    background-color:blueviolet;
+}
+
+.one {
+    background-color: green; font-family: 'Times New Roman', Times, serif;
+    font-size: large;
+}
+
+ .three {margin: 10px; background-color: brown; padding: 100px; font-size: larger;
+    color: antiquewhite;
+}
+
+.two {
+    background-color: blue; padding: 100px; font-size: larger;
+    color: antiquewhite;
+}
+button {
+    background-color: brown; font-size: large; color: blanchedalmond;
+}
+
+#mi{
+    background-color: yellow; font: 1em sans-serif; color: rgb(18, 182, 31);
+    padding: 70px;
+}
+
+.form { background-color: rgb(231, 226, 226);font-size: large; color: azur;
+     margin: 50px;
+    padding-right: 100px;
+    padding-left: 100px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    
+    
+ }
+ .fill  {color: brown ;
+    font-size: larger;
+
+ }
+ .formfield {background-color: aqua;
+    color: black;
+    display: block;
+    padding: 20px;
+    border-radius: 10px;
+
+
+ }
+ p {
+    padding-top: 40px;
+ }
+ button {
+    background-color: rgb(51, 51, 176);
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 5px;
+    padding-top: 5px;
+    color: azure;
+    border: 4px;
+    border-radius: 7px;
+ }
+ button:hover {
+    background-color: darkmagenta;
+    transform: scale(0.99);
+    transition: 0.3s;
+ }
+ button:active {
+    background-color: brown;
+ }
+ .scroll {
+    height: 50px;
+    width: 400px;
+    overflow: scroll;
+ }
